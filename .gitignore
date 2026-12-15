@@ -1,0 +1,21 @@
+# Reproducible simulation output
+output/
+
+# Local measurements and ROOT files (keep the BL05 conversion macro)
+*.root
+/BL05LowDiv/*.root.png
+
+# Retired implementation
+/attic/
+
+# ROOT ACLiC build products
+*_C.d
+*_C.so
+*_C.dylib
+*_C_ACLiC*
+*.pcm
+*.rootmap
+
+# macOS and editor backups
+.DS_Store
+*~
